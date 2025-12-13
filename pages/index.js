@@ -31,7 +31,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>{`Java Exam - ${CONFIG.studentName}`}</title>
+        <title>{`Advanced Java Lab Record - ${CONFIG.studentName}`}</title>
         <meta name="description" content="Java exam weekly assignments PDF viewer" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
       </Head>
@@ -44,7 +44,7 @@ export default function Home() {
               {/* Student Info */}
               <div className="flex-1">
                 <h1 className="text-2xl font-bold text-gray-900 mb-1">
-                  Java Programming Exam
+                  Advanced Java Programming Lab Record
                 </h1>
                 <div className="text-sm text-gray-600 space-y-1">
                   <p>
